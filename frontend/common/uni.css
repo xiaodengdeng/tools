@@ -1,0 +1,15 @@
+.uni-btn {
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: none;
+  line-height: normal;
+}
+
+.uni-btn::after {
+  border: none;
+}
+
+page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Segoe UI, Arial, Roboto, 'PingFang SC', 'miui', 'Hiragino Sans GB', 'Microsoft Yahei', sans-serif;
+}
